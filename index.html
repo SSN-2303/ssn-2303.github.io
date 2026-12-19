@@ -22,7 +22,10 @@
     .project-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:-8px 0 18px}.project-search{display:block;flex:1;max-width:440px}.project-search input{width:100%;border:1px solid #cdd3c7;background:var(--white);color:var(--ink);padding:11px 13px;font:12px var(--sans);outline:none}.project-search input:focus{border-color:#839748;box-shadow:0 0 0 3px #83974822}.project-count{margin:0;color:#657068;font:11px var(--mono)}.project-details-btn{align-self:flex-end;margin-top:-7px;border:1px solid #d7ddcc;background:transparent;color:#53614c;padding:8px 10px;font:10px var(--mono);cursor:pointer;transition:.2s}.project-details-btn:hover,.project-details-btn:focus-visible{background:var(--ink);border-color:var(--ink);color:var(--white)}.project-details-btn:focus-visible,.project-search input:focus-visible,.project-dialog-close:focus-visible{outline:2px solid #87a64d;outline-offset:2px}.project-dialog{position:relative;width:min(760px,calc(100vw - 28px));max-width:none;max-height:88vh;overflow:auto;border:1px solid var(--line);padding:34px 28px 26px;background:var(--white);color:var(--ink);box-shadow:0 22px 80px #0003}.project-dialog::backdrop{background:#101a19b8;backdrop-filter:blur(3px)}.project-dialog-close{position:absolute;right:12px;top:10px;border:0;background:var(--ink);color:var(--white);width:34px;height:34px;font-size:21px;line-height:1;cursor:pointer}.project-dialog-content>div{display:block}.project-dialog-content .project-media img{height:220px}.project-empty{margin:20px 0;color:var(--muted);font-size:14px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
         .instruction-game{background:#f3f1e9}.instruction-card{max-width:760px;margin:auto;padding:clamp(22px,5vw,42px);background:#172321;color:#f3f1e9;border:1px solid #32413a}.instruction-card p{color:#bec7bd}.instruction-meta{display:flex;justify-content:space-between;gap:12px;font:11px var(--mono);color:#b8d291;text-transform:uppercase;letter-spacing:.07em}.instruction-prompt{font-size:clamp(20px,3vw,28px);line-height:1.3;color:#fffef9!important;margin:25px 0}.instruction-options{display:flex;flex-wrap:wrap;gap:10px}.instruction-option{min-width:110px;flex:1;border:1px solid #718078;background:#20312a;color:#fffef9;padding:14px 16px;font:600 13px var(--sans);cursor:pointer;transition:transform .15s,outline-color .15s}.instruction-option:hover{transform:translateY(-2px)}.instruction-option:focus-visible,.instruction-start:focus-visible,.instruction-next:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.instruction-option[data-color="green"]{border-color:#8ecf6a}.instruction-option[data-color="blue"]{border-color:#73b9eb}.instruction-option[data-color="orange"]{border-color:#ffad77}.instruction-option[data-color="purple"]{border-color:#c2a1f3}.instruction-option:disabled{cursor:default;opacity:.9}.instruction-feedback{min-height:26px;margin:14px 0 4px;color:var(--lime)!important;font-size:14px}.instruction-start,.instruction-next{border:1px solid var(--lime);background:var(--lime);color:var(--ink);padding:11px 16px;font:650 12px var(--sans);cursor:pointer}.instruction-next{margin-top:10px}.instruction-panel[hidden],.instruction-next[hidden]{display:none}.instruction-start:hover,.instruction-next:hover{background:#d5ff8a}.instruction-card .instruction-help{font:11px var(--mono);color:#9fac9f;margin-top:20px}
 
-    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0;gap:34px}.visual{min-height:340px}.about-grid,.experience{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.nav{gap:14px}.availability{display:none}}
+    .pid-card{color:var(--ink);background:#fffef9;border-color:#d9ddd3}.pid-card p{color:#59645d}.pid-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px;margin:22px 0 28px}.pid-control{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 12px;font:12px var(--mono);color:#53614c}.pid-control output{color:var(--ink);font-weight:700}.pid-control input{grid-column:1/-1;width:100%;accent-color:#789643;cursor:pointer}.pid-chart-wrap{padding:16px;border:1px solid #d9ddd3;background:#f7f6f0}.pid-chart-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font:11px var(--mono);color:#53614c}.pid-legend{display:flex;gap:14px}.pid-legend span{display:flex;align-items:center;gap:6px}.pid-key{display:inline-block;width:18px;height:2px;background:#789643}.pid-key.setpoint{background:repeating-linear-gradient(90deg,#68746b 0 4px,transparent 4px 7px)}.pid-chart{display:block;width:100%;height:auto;margin-top:10px;overflow:visible}.pid-chart .gridline{stroke:#d9ddd3;stroke-width:1}.pid-chart .axis-label{fill:#69746d;font:10px var(--mono)}.pid-chart .pid-setpoint{fill:none;stroke:#68746b;stroke-width:2;stroke-dasharray:6 5}.pid-chart .pid-response{fill:none;stroke:#789643;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.pid-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}.pid-metric{padding:12px;border:1px solid #d9ddd3}.pid-metric small{display:block;font:9px var(--mono);color:#68746b;text-transform:uppercase;letter-spacing:.04em}.pid-metric strong{display:block;margin-top:5px;font:16px var(--mono);color:#26372f}.pid-summary{min-height:24px;margin:14px 0 0;color:#53614c;font-size:12px}.pid-note{font:10px var(--mono);color:#727c74!important;margin-top:20px}
+@media(max-width:540px){.pid-metrics{grid-template-columns:1fr 1fr}.pid-controls{gap:12px}}
+
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0;gap:34px}.visual{min-height:340px}.about-grid,.experience{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.nav{gap:14px}.availability{display:none}}
     @media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.topbar{height:60px}.nav a:nth-child(2){display:none}.hero h1{font-size:45px}.lead{font-size:15px}.visual{min-height:300px;padding:18px}.board{inset:78px 22px 52px}.node{padding:10px}.node strong{font-size:13px}.node.center{width:104px;height:104px}.project-grid,.edu-grid{grid-template-columns:1fr}.project{min-height:245px}.skill-card{min-height:150px;padding:15px}.ticker{gap:18px}.footer{flex-direction:column}}
     @media print{body{background:#fff}.topbar{position:static}.hero{padding-top:40px}.visual{print-color-adjust:exact;-webkit-print-color-adjust:exact}.ticker{display:none}section{padding:38px 0}.contact{print-color-adjust:exact;-webkit-print-color-adjust:exact}.btn{text-decoration:none}}
   </style>
@@ -79,20 +82,26 @@
       </div>
     </div></section>
 
-        <section class="instruction-game" id="jeu"><div class="wrap">
-      <div class="section-head"><div><div class="section-tag">Mini-jeu · Attention</div><h2>Suivez la consigne.</h2></div><p>5 consignes rapides pour tester votre attention. Lisez, choisissez la bonne couleur et découvrez votre score.</p></div>
-      <div class="instruction-card">
-        <div class="instruction-meta"><span id="instruction-status">Prêt ?</span><span>5 manches</span></div>
-        <p class="instruction-prompt" id="instruction-prompt">Cliquez sur « Commencer » pour lancer le défi.</p>
-        <button class="instruction-start" id="instruction-start" type="button">Commencer le jeu</button>
-        <div class="instruction-panel" id="instruction-panel" hidden>
-          <div class="instruction-options" id="instruction-options" role="group" aria-label="Choisissez une couleur"></div>
-          <p class="instruction-feedback" id="instruction-feedback" role="status" aria-live="polite"></p>
-          <button class="instruction-next" id="instruction-next" type="button" hidden>Manche suivante →</button>
+            <section class="instruction-game" id="simulateur"><div class="wrap">
+      <div class="section-head"><div><div class="section-tag">Simulateur · Commande moteur</div><h2>Suivi de consigne<br>par PID.</h2></div><p>Modifie la vitesse demandée et les gains P, I et D. Observe la réponse d’une MCC, son dépassement et son erreur finale.</p></div>
+      <div class="instruction-card pid-card">
+        <div class="pid-controls">
+          <label class="pid-control" for="pid-setpoint"><span>Consigne de vitesse</span><output id="pid-setpoint-value" for="pid-setpoint">1 500 tr/min</output><input id="pid-setpoint" type="range" min="500" max="2500" step="100" value="1500"></label>
+          <label class="pid-control" for="pid-kp"><span>Gain proportionnel · Kp</span><output id="pid-kp-value" for="pid-kp">0,060</output><input id="pid-kp" type="range" min="0" max="0.12" step="0.005" value="0.06"></label>
+          <label class="pid-control" for="pid-ki"><span>Gain intégral · Ki</span><output id="pid-ki-value" for="pid-ki">0,18</output><input id="pid-ki" type="range" min="0" max="0.5" step="0.01" value="0.18"></label>
+          <label class="pid-control" for="pid-kd"><span>Gain dérivé · Kd</span><output id="pid-kd-value" for="pid-kd">0,006</output><input id="pid-kd" type="range" min="0" max="0.05" step="0.001" value="0.006"></label>
         </div>
-        <p class="instruction-help">Astuce : prenez le temps de lire chaque consigne avant de cliquer.</p>
+        <div class="pid-chart-wrap">
+          <div class="pid-chart-head"><strong>Réponse en vitesse · 0 à 6 s</strong><div class="pid-legend"><span><i class="pid-key setpoint"></i>Consigne</span><span><i class="pid-key"></i>Vitesse moteur</span></div></div>
+          <svg class="pid-chart" viewBox="0 0 720 320" role="img" aria-label="Courbe de suivi de consigne du moteur"><g aria-hidden="true"><line class="gridline" x1="55" y1="25" x2="700" y2="25"></line><line class="gridline" x1="55" y1="100" x2="700" y2="100"></line><line class="gridline" x1="55" y1="175" x2="700" y2="175"></line><line class="gridline" x1="55" y1="250" x2="700" y2="250"></line><text class="axis-label" x="8" y="29">3000</text><text class="axis-label" x="8" y="104">2000</text><text class="axis-label" x="8" y="179">1000</text><text class="axis-label" x="31" y="254">0</text><text class="axis-label" x="52" y="280">0 s</text><text class="axis-label" x="365" y="280">3 s</text><text class="axis-label" x="678" y="280">6 s</text><text class="axis-label" x="306" y="310">Temps</text><text class="axis-label" transform="translate(15 165) rotate(-90)">Vitesse (tr/min)</text></g><polyline class="pid-setpoint" id="pid-setpoint-line" points=""></polyline><polyline class="pid-response" id="pid-response-line" points=""></polyline></svg>
+        </div>
+        <div class="pid-metrics"><div class="pid-metric"><small>Temps de montée 10–90 %</small><strong id="pid-rise">—</strong></div><div class="pid-metric"><small>Dépassement maximal</small><strong id="pid-overshoot">—</strong></div><div class="pid-metric"><small>Erreur finale</small><strong id="pid-error">—</strong></div><div class="pid-metric"><small>Commande PWM finale</small><strong id="pid-pwm">—</strong></div></div>
+        <p class="pid-summary" id="pid-summary" role="status" aria-live="polite"></p>
+        <p class="pid-note">Modèle pédagogique simplifié d’une MCC · paramètres ajustables · simulation, pas un essai matériel.</p>
       </div>
     </div></section>
+
+
 
 <section class="projects" id="projets"><div class="wrap">
       <div class="section-head"><div><div class="section-tag">03 / Sélection</div><h2>Projets techniques.</h2></div><p>Des travaux allant de la simulation de lois de commande à leur implémentation sur des cibles embarquées et des prototypes énergétiques.</p></div>
@@ -175,49 +184,49 @@ projectCards.forEach(card=>{
 });
 document.querySelector(".project-dialog-close").addEventListener("click",()=>projectDialog.close());
 projectDialog.addEventListener("click",event=>{if(event.target===projectDialog)projectDialog.close()});
-const instructionGame=document.querySelector("#jeu");
-if(instructionGame){
- const labels={green:"vert",blue:"bleu",orange:"orange",purple:"violet"};
- const colors=Object.keys(labels),roundLimit=5;
- const startButton=document.querySelector("#instruction-start");
- const nextButton=document.querySelector("#instruction-next");
- const panel=document.querySelector("#instruction-panel");
- const prompt=document.querySelector("#instruction-prompt");
- const status=document.querySelector("#instruction-status");
- const options=document.querySelector("#instruction-options");
- const feedback=document.querySelector("#instruction-feedback");
- let round=0,score=0,target="",locked=false;
- function showRound(){
-  locked=false;round++;target=colors[Math.floor(Math.random()*colors.length)];
-  status.textContent="Manche "+round+" / "+roundLimit+" · Score "+score;
-  prompt.textContent="Cliquez sur le bouton "+labels[target]+".";
-  feedback.textContent="";nextButton.hidden=true;options.replaceChildren();
-  [...colors].sort(()=>Math.random()-.5).forEach(color=>{
-   const button=document.createElement("button");
-   button.type="button";button.className="instruction-option";button.dataset.color=color;
-   button.textContent=labels[color].charAt(0).toUpperCase()+labels[color].slice(1);
-   button.addEventListener("click",()=>{
-    if(locked)return;locked=true;
-    options.querySelectorAll("button").forEach(item=>item.disabled=true);
-    if(color===target){score++;feedback.textContent="Bien joué ! Consigne suivie.";feedback.style.color="var(--lime)";}
-    else{feedback.textContent="Pas tout à fait. La consigne demandait : "+labels[target]+".";feedback.style.color="#ffad77";}
-    status.textContent="Manche "+round+" / "+roundLimit+" · Score "+score;
-    nextButton.textContent=round===roundLimit?"Voir mon résultat":"Manche suivante →";
-    nextButton.hidden=false;
-   });
-   options.append(button);
-  });
+const pidSimulator=document.querySelector("#simulateur");
+if(pidSimulator){
+ const setpointControl=document.querySelector("#pid-setpoint");
+ const kpControl=document.querySelector("#pid-kp");
+ const kiControl=document.querySelector("#pid-ki");
+ const kdControl=document.querySelector("#pid-kd");
+ const fmt=(value,digits=0)=>Number(value).toFixed(digits).replace(".",",");
+ function simulatePID(){
+  const setpoint=Number(setpointControl.value),kp=Number(kpControl.value),ki=Number(kiControl.value),kd=Number(kdControl.value);
+  document.querySelector("#pid-setpoint-value").textContent=fmt(setpoint)+" tr/min";
+  document.querySelector("#pid-kp-value").textContent=fmt(kp,3);
+  document.querySelector("#pid-ki-value").textContent=fmt(ki,2);
+  document.querySelector("#pid-kd-value").textContent=fmt(kd,3);
+  const dt=.01,duration=6,tau=.55,maxSpeed=3000,samples=[];
+  let speed=0,integral=0,previousSpeed=0,filteredDerivative=0,pwm=0,peak=0,rise10=NaN,rise90=NaN;
+  for(let step=0;step<=duration/dt;step++){
+   const time=step*dt,error=setpoint-speed,pTerm=kp*error;
+   filteredDerivative=.8*filteredDerivative+.2*((speed-previousSpeed)/dt);
+   previousSpeed=speed;
+   const candidateIntegral=Math.max(-100,Math.min(100,integral+ki*error*dt));
+   let raw=pTerm+candidateIntegral-kd*filteredDerivative;
+   if(!((raw>100&&error>0)||(raw<0&&error<0)))integral=candidateIntegral;
+   raw=pTerm+integral-kd*filteredDerivative;
+   pwm=Math.max(0,Math.min(100,raw));
+   samples.push({time,speed});
+   speed+=((pwm/100*maxSpeed-speed)/tau)*dt;
+   peak=Math.max(peak,speed);
+   if(Number.isNaN(rise10)&&speed>=setpoint*.1)rise10=time;
+   if(Number.isNaN(rise90)&&speed>=setpoint*.9)rise90=time;
+  }
+  const x=t=>55+(t/duration)*645,y=rpm=>250-(rpm/maxSpeed)*225;
+  document.querySelector("#pid-setpoint-line").setAttribute("points",samples.map(point=>x(point.time).toFixed(1)+","+y(setpoint).toFixed(1)).join(" "));
+  document.querySelector("#pid-response-line").setAttribute("points",samples.map(point=>x(point.time).toFixed(1)+","+y(point.speed).toFixed(1)).join(" "));
+  document.querySelector("#pid-rise").textContent=Number.isNaN(rise90)?"Non atteint":fmt(Math.max(0,rise90-rise10),2)+" s";
+  document.querySelector("#pid-overshoot").textContent=fmt(Math.max(0,(peak-setpoint)/setpoint*100),1)+" %";
+  document.querySelector("#pid-error").textContent=fmt(Math.abs(setpoint-speed),1)+" tr/min";
+  document.querySelector("#pid-pwm").textContent=fmt(pwm,1)+" %";
+  document.querySelector("#pid-summary").textContent="Réponse calculée sur 6 secondes · modèle moteur du premier ordre avec saturation PWM et anti-windup.";
  }
- startButton.addEventListener("click",()=>{round=0;score=0;startButton.hidden=true;panel.hidden=false;showRound();});
- nextButton.addEventListener("click",()=>{
-  if(round<roundLimit){showRound();return;}
-  prompt.textContent="Défi terminé : "+score+" / "+roundLimit+" bonnes réponses.";
-  status.textContent=score===roundLimit?"Parfait !":score>=3?"Bien joué !":"À retenter ?";
-  feedback.textContent=score===roundLimit?"Sans faute !":score>=3?"Belle attention, vous avez suivi la plupart des consignes.":"Un nouvel essai vous aidera à améliorer votre score.";
-  options.replaceChildren();nextButton.hidden=true;
-  startButton.textContent="Rejouer";startButton.hidden=false;panel.hidden=false;
- });
+ [setpointControl,kpControl,kiControl,kdControl].forEach(control=>control.addEventListener("input",simulatePID));
+ simulatePID();
 }
+
 filterProjects();
 </script></body>
 </html>
