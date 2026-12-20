@@ -28,7 +28,8 @@
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0;gap:34px}.visual{min-height:340px}.about-grid,.experience{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.nav{gap:14px}.availability{display:none}}
     @media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.topbar{height:60px}.nav a:nth-child(2){display:none}.hero h1{font-size:45px}.lead{font-size:15px}.visual{min-height:300px;padding:18px}.board{inset:78px 22px 52px}.node{padding:10px}.node strong{font-size:13px}.node.center{width:104px;height:104px}.project-grid,.edu-grid{grid-template-columns:1fr}.project{min-height:245px}.skill-card{min-height:150px;padding:15px}.ticker{gap:18px}.footer{flex-direction:column}}
     @media print{body{background:#fff}.topbar{position:static}.hero{padding-top:40px}.visual{print-color-adjust:exact;-webkit-print-color-adjust:exact}.ticker{display:none}section{padding:38px 0}.contact{print-color-adjust:exact;-webkit-print-color-adjust:exact}.btn{text-decoration:none}}
-  </style>
+  .profile-aside{display:grid;grid-template-columns:126px minmax(0,1fr);gap:18px;align-items:start}.profile-portrait{margin:0}.profile-portrait img{display:block;width:126px;height:168px;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:3px;box-shadow:0 10px 28px #101a191a}.profile-portrait figcaption{font:9px var(--mono);color:#778179;text-transform:uppercase;letter-spacing:.04em;margin-top:7px}.profile-aside .facts{min-width:0}@media(max-width:540px){.profile-aside{grid-template-columns:104px minmax(0,1fr);gap:14px}.profile-portrait img{width:104px;height:140px}.profile-aside .fact{font-size:12px}}
+</style>
 </head>
 <body>
   <header class="wrap topbar">
@@ -64,7 +65,7 @@
       <div class="section-head"><div><div class="section-tag">01 / Profil</div><h2>Du modèle<br>au système réel.</h2></div><p>Un socle en systèmes embarqués, enrichi par des projets d’automatique, d’énergie, d’automobile et de mobilité électrique.</p></div>
       <div class="about-grid">
         <div class="about-copy">En cinquième année de cycle ingénieur à l’ENSA Marrakech, je me spécialise en <strong>systèmes électroniques embarqués et commandes des systèmes</strong>. Mon parcours relie la modélisation sous MATLAB/Simulink au prototypage sur STM32, PIC et dSPACE. Je m’intéresse particulièrement à la commande de machines électriques, aux convertisseurs de puissance et aux systèmes énergétiques pour l’automobile et les énergies renouvelables.</div>
-        <div class="facts"><div class="fact"><span>Formation</span><span>ENSA Marrakech · SEECS</span></div><div class="fact"><span>Expérience</span><span>KREXPERTS · 2025</span></div><div class="fact"><span>Axes</span><span>Commande · Embarqué · Énergie</span></div><div class="fact"><span>PFE recherché</span><span>Dès février 2027</span></div><div class="fact"><span>Localisation</span><span>Casablanca, Maroc</span></div></div>
+        <div class="profile-aside"><figure class="profile-portrait"><img src="profile/portrait.jpg" alt="Portrait de Serigne Saliou Ndiaye" loading="lazy" decoding="async"><figcaption>Serigne Saliou Ndiaye</figcaption></figure><div class="facts"><div class="fact"><span>Formation</span><span>ENSA Marrakech · SEECS</span></div><div class="fact"><span>Expérience</span><span>KREXPERTS · 2025</span></div><div class="fact"><span>Axes</span><span>Commande · Embarqué · Énergie</span></div><div class="fact"><span>PFE recherché</span><span>Dès février 2027</span></div><div class="fact"><span>Localisation</span><span>Casablanca, Maroc</span></div></div></div>
       </div>
     </section>
 
